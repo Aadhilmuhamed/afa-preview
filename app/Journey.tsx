@@ -1,5 +1,5 @@
 'use client'
-import {routes} from './routes'
+import {routes,base} from './routes'
 import {useEffect,useRef,useState} from 'react'
 import {ArrowDown,ArrowRight,ArrowUpRight,ChevronLeft,ChevronRight,Pause,Play} from 'lucide-react'
 import {site,chapters} from '../config/site'
@@ -61,7 +61,7 @@ export function Journey({lang}:{lang:number}){
    return new Promise<void>(resolve=>{
     const img=new Image()
     img.onload=img.onerror=()=>{if(!dead){images.set(i,img);setLoad(Math.round(100*++loaded/(Math.min(frames,10)+1)));if(pos<1)paint()}resolve()}
-    img.src=movie&&i>=0?'/frames/'+(small?'mobile':'desktop')+'/'+String(i+1).padStart(4,'0')+'.webp':'/images/'+(small?'m':'')+(i===-1?4:keys[i])+'.webp'
+    img.src=base+(movie&&i>=0?'/frames/'+(small?'mobile':'desktop')+'/'+String(i+1).padStart(4,'0')+'.webp':'/images/'+(small?'m':'')+(i===-1?4:keys[i])+'.webp')
    })
   }
   if(lite)setLoad(100)

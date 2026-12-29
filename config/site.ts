@@ -1,6 +1,6 @@
 // Demo values. Replace with verified business information before publishing.
 export const site = {
- name:"AFA Construction", url:"http://localhost:3010", phone:"", whatsapp:"", email:"",
+ name:"AFA Construction", url:"https://aadhilmuhamed.github.io/afa-preview", phone:"", whatsapp:"", email:"",
  address:"Sri Lanka", hours:"Mon–Sat · 8 am–5 pm", socials:[] as {label:string,url:string}[],
  mapEmbed:"", stats:[["120","Projects"],["96","Families"],["8","Districts"],["12","Years"]],
  prices:{Basic:[8500,10500], Standard:[11000,14500], Premium:[15500,21000]} as Record<string,number[]>,

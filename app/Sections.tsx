@@ -1,11 +1,11 @@
-import {routes} from './routes'
+import {routes,base} from './routes'
 import {useRef,useState,useEffect} from 'react'
 import {ArrowUpRight,ChevronLeft,ChevronRight,X} from 'lucide-react'
 import {motion} from 'motion/react'
 import Image from 'next/image'
 import {site,services,floors,processSteps,projects,reviews,faq} from '../config/site'
 import Quote from './Quote'
-const photo=(n:number)=>'/images/'+n+'.webp'
+const photo=(n:number)=>base+'/images/'+n+'.webp'
 const changes=[['Site to home',0,4],['Exterior finishes',3,4],['Structure to facade',2,3]] as const
 function Counter({value}:{value:string}){
  const r=useRef<HTMLElement>(null)
